@@ -7,3 +7,6 @@
 - Actualizar una rama
 1. Branch lista una rama
 2. Git switch cambiarme de rama
+
+[endigital](cachapa.jpg)
+[Google](https://store.supercell.com/es/)
